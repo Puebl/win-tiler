@@ -1,0 +1,36 @@
+# WinTiler configuration
+
+[modifiers]
+ctrl = true
+alt = true
+shift = false
+win = false
+
+[grid]
+cols = 3
+rows = 3
+# gap in pixels between window and work area border (applies on all sides)
+gap = 8
+
+[hotkeys.halves]
+left = "H"
+right = "L"
+up = "K"
+down = "J"
+
+[hotkeys.quarters]
+tl = "Y"
+tr = "U"
+bl = "B"
+br = "N"
+
+# Grid cell keys, left-to-right, top-to-bottom
+hotkeys.grid = ["1","2","3","4","5","6","7","8","9"]
+
+[hotkeys.monitor]
+prev = "LEFT"
+next = "RIGHT"
+
+[hotkeys.other]
+maximize = "M"
+quit = "Q"
